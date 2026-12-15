@@ -1,0 +1,22 @@
+
+def jarvis():
+    print("Hello! I am Jarvis.")
+    print("Your personal assistant is ready!")
+
+    while True:
+        command = input("You: ").lower()
+
+        if command in ["exit", "выход", "пока"]:
+            print("Jarvis: Goodbye!")
+            break
+        elif "привет" in command:
+            print("Jarvis: Привет! Рад тебя видеть!")
+        elif "имя" in command:
+            print("Jarvis: Меня зовут Jarvis.")
+        elif "как дела" in command:
+            print("Jarvis: Всё отлично! Чем могу помочь?")
+        else:
+            print("Jarvis: Я пока учусь. Скоро буду умнее!")
+
+if __name__ == "__main__":
+    jarvis()
